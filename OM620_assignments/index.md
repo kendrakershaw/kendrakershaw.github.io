@@ -1,9 +1,13 @@
-# OM 620 Assignments
+# Safety Stock Analysis
+## OM 620 Assignments
 
 [Click to view the project notebooks and data](https://github.com/kendrakershaw/OM-620-Assignments)
 
-## Assignment 1
-This focuses on the data cleaning and preparation of the transaction data. In Python I corrected column names, corrected data types, and missing values. I also engineered a country feature by extracting the country code from manufacturing site codes. 
+
+## Step 1
+This focuses on the data cleaning and preparation of the transaction data. In Python we corrected column names, data types, and missing values. We also engineered a country feature by extracting the country code from manufacturing site codes. 
+
+The data preparation is extremely important when calculating safety stock. Having accurate lead time and order quantity values is very important if we want an accurate safety stock estimation. We changed missing values to "missing" so the other features could be preserved. A country column, sites, and divisions help give context to the items we are analyzing. All of these steps set up the data for an accurate safety stock calculation of the make-to-stock items. 
 
 **Important Findings:**
 
@@ -17,8 +21,13 @@ transaction[Transaction_ValuesMissing] = transaction[Transaction_ValuesMissing].
 - Created a column that tells us if the item is manufactured in the United States, Poland, Canada, or Japan.
 - Identified we are working with 368 SKU's, 19 different manufacturing sites, 54 known divisions, and item BB9C0690 has the greatest demand.
 
-## Assignment 2
-This focuses on make to stock (MTS) items and calculating the safety stock for each SKU.
+## Step 2
+These calculations give an estimate for safety stock for each of the make-to-stock items. With this, the company can better plan for demand variability. By comparing the safety stock quantities across three different service levels, we can give the company a better understanding of how much extra inventory they should plan to have, depending on the importance of the item. A higher service level requires more safety stock which reduces the risk of stockouts but raises a concern of too much inventory. 
+
+We filtered for make-to-stock items and finished goods, then grouped the data by SKU. For each we calculated the standard deviation of order quantity and average lead time and used that in the safety stock equation.  
+
+This is the safety stock equation that was used:\
+  **Safety Stock = Service Level Coefficients x Standard Deviation of Order Quantity x Square Root of Average Lead Time**
 
 **Important Findings:**
 - Calculated the service level coefficients for 75%, 90% and 95% with a standard normal distribution.\
@@ -33,7 +42,12 @@ mts_z95 = stats.norm.ppf(.95)`
 )`
 ![screenshot](/assets/img/ss_calculation.png)
 - Identified which SKU's have highest and lowest safety stock, as well as the average.
+- At a 95% service level:
+   - SKU `F39BBC11` has the highest safety stock estimation at about 370 units.
+   - SKU `2462CBBC` has the lowst at about 31 units
+   - The average estimated  safety stock across all SKU's was 124.2 units. 
 
-This is the safety stock equation that was used:\
-  **Safety Stock = Service Level Coefficients x Standard Deviation of Order Quantity x Square Root of Average Lead Time**
-  
+
+
+This project is in progress and will be updated with final analysis. 
+
