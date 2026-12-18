@@ -53,7 +53,7 @@ The Power BI dashboard is a tool that can be used by the supply chain team to un
 
 These pages give a quick overview of transportation costs and invoice delays. The charts can be filtered so the user can focus on a specific business division or a certain origin site. The user can compare the differences across the different transportation modes. 
 
-![forecast](assets\img\forecast_screenshot.png)
+![forecast](../assets/img/forecast_screenshot.png)
 
 This page includes a 12-month forecast for Dr. Bronner's total transportation costs. This gives the team an idea of how much the actual transportation cost would be if they are waiting on invoices that are delayed by weeks. If a shipment transported via less-than-container load has a very delayed invoice, it is important that Dr. Bronner's is able to anticipate a high upcoming invoice.  
 
