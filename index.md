@@ -7,33 +7,17 @@ I am a M.S. Business Analytics student at California State University, San Marco
 [View my LinkedIn Profile](https://www.linkedin.com/in/kendra-kershaw/?isSelfProfile=true)
 
 
-## Education
-
-**California State University San Marcos**
-\
-Master of Science in Business Analytics
-\
-*August 2026 - August 2027*
-
-**California State University San Marcos**
-\
-Bachelors of Science in Business Administration – Business Analytics
-\
-August 2022 - May 2026
-- Magna Cum Laude
-
-**Honors and Leadership**
-- Outstanding Business Analytics Student, College of Business Administration (2025-2026)
-- Director of Outreach for Business Analytics Student Society (BASS)
-
-  - Led outreach presentations promoting the Business Analytics program and increasing BASS engagement.
-
- - 2nd place, BASS Forecasting Competition (Spring, 2026) 
-- 1st place, BASS Forecasting Competition (Fall, 2025)
-
-
 
 ## Projects
+
+**Transportation Cost Analysis**\
+(Python and Power BI)
+- Identified a clear business problem and visualization plan. 
+- Cleaned and prepared shipment data to find patterns in transportation costs and invoice delays.
+- Created an interactive dashboard to view transportation costs and invoice delays across shipping modes, regions, and manufacturing sites.
+- Created a 12-month forecast for invoice amounts to help the supply chain team anticipate upcoming costs.
+
+[Click to View Project](https://kendrakershaw.github.io/OM621_assignments/)
 
 **Safety Stock Planning — In Progress**\
 (Python)
@@ -66,6 +50,32 @@ August 2022 - May 2026
 - Developed an automated Excel tool using VBA to optimize production planning and inventory decisions.
 
 - Automated calculations and reporting to improve efficiency and support operational planning.
+
+
+## Education
+
+**California State University San Marcos**
+\
+Master of Science in Business Analytics
+\
+*August 2026 - August 2027*
+
+**California State University San Marcos**
+\
+Bachelors of Science in Business Administration – Business Analytics
+\
+August 2022 - May 2026
+- Magna Cum Laude
+
+**Honors and Leadership**
+- Outstanding Business Analytics Student, College of Business Administration (2025-2026)
+- Director of Outreach for Business Analytics Student Society (BASS)
+
+  - Led outreach presentations promoting the Business Analytics program and increasing BASS engagement.
+
+ - 2nd place, BASS Forecasting Competition (Spring, 2026) 
+- 1st place, BASS Forecasting Competition (Fall, 2025)
+
 
 ## Professional Experience
 **Instructional Student Assistant**
