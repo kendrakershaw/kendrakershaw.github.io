@@ -8,11 +8,6 @@ There are three main parts of this project. In Part I, I developed a clear busin
 
 In Part III, I created a Power BI dashboard that gives an overview of transportation cost and invoice delay, and forecasts transportation costs for the next 12 months. It includes interactive charts that allow the user to explore historical transportation costs and invoice delays across different transportation modes, origin regions, and business divisions. It also includes a 12-month forecast for total transportation cost so Dr. Bronner’s can gain visibility for budgeting for transportation costs for future months.
 
-## The Storyboard
-The storyboard was the first step in understanding the business problem and identifying what Dr. Bronner's supply chain team hopes to get from this project. It is the plan for how I will visualize the finding in Part III, from Part II. 
-
-![alt text](../assets/img/storyboard.png)
-
 
 ## Dr. Bronner's Business Problem (Part I)
 
