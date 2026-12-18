@@ -11,8 +11,8 @@ In Part III, I created a Power BI dashboard that gives an overview of transporta
 ## The Storyboard
 The storyboard was the first step in understanding the business problem and identifying what Dr. Bronner's supply chain team hopes to get from this project. It is the plan for how I will visualize the finding in Part III, from Part II. 
 
+![alt text](../assets/img/storyboard.png)
 
-<img src="plots/storyboard.png" width="500">
 
 ## Dr. Bronner's Business Problem (Part I)
 
@@ -33,11 +33,11 @@ The invoice delay calculation is very important and was used in the majority of 
 `ship_data['invoice_delay'] = ship_data['invoice_date'] - ship_data['shipping_date']`\
 
 
-![delay by mode](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/plots/11_distrib_delay_by_mode.png)
+![delay by mode](../assets/img/11_distrib_delay_by_mode.png)
 
 There was a lot of variation in invoice delay across transportation modes. Shipments sent via less-than-container load had the longest median delay at about 8 weeks but ranged from 4 to 13 weeks. Understanding the transportation mode for shipments is important because it appears that there is a relationship between transportation mode and invoice delay. 
 
-![invoice amount by mode](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/plots/12_invoice_amount_over_time.png)
+![invoice amount by mode](../assets/img/12_invoice_amount_over_time.png)
 
 This chart shows invoice amount over time. It shows increases in invoice delay as the end of the year approaches, then a sudden drop at the beginning of the year. It also shows that full container load and less-than-container load have much higher average invoice amounts than the other transportation modes. These are very interesting patterns and can be explored further in the dashboard. 
 
@@ -48,12 +48,12 @@ The Python notebook helps us identify these interesting patterns in invoice dela
 The Power BI dashboard is a tool that can be used by the supply chain team to understand the transportation costs and delays, and it can be updated with real-time data. It will give Dr. Bronner's an overview of total transportation costs and invoice delays, and most importantly, a 12-month forecast that can help plan future budgeting. 
 
 
-![alt text](../assets/img/transportation_dashbaord.png)
-![Delay analysis](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/pbi/invoice_delay_screenshot.png)
+![alt text](../assets/img/transportation_screenshot.png)
+![alt text](../assets/img/delay_screenshot.png)
 
 These pages give a quick overview of transportation costs and invoice delays. The charts can be filtered so the user can focus on a specific business division or a certain origin site. The user can compare the differences across the different transportation modes. 
 
-![forecast](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/pbi/forecast_screenshot.png)
+![forecast](assets\img\forecast_screenshot.png)
 
 This page includes a 12-month forecast for Dr. Bronner's total transportation costs. This gives the team an idea of how much the actual transportation cost would be if they are waiting on invoices that are delayed by weeks. If a shipment transported via less-than-container load has a very delayed invoice, it is important that Dr. Bronner's is able to anticipate a high upcoming invoice.  
 
